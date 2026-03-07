@@ -29,31 +29,31 @@
   "resources": [
     {
       "name": "GeoJSON LME Boundaries Polygon Updated 2013-08",
-      "path": "polygon/json/lme66.geojson",
+      "path": "polygons/json/lme66.geojson",
       "format": "geojson",
       "mediatype": "application/json",
-      "bytes": 17303
+      "bytes": 17303231
     },
     {
       "name": "TopoJSON LME Boundaries Polygon Updated 2013-08",
-      "path": "polygon/json/lme66.topojson",
+      "path": "polygons/json/lme66.topojson",
       "format": "topojson",
       "mediatype": "application/json",
-      "bytes":   5472
+      "bytes": 5472307
     },
     {
       "name": "GeoJSON LME Boundaries Offshore Updated 2013-08",
       "path": "offshore/json/lme66-offshore.geojson",
       "format": "geojson",
       "mediatype": "application/json",
-      "bytes": 760
+      "bytes": 760349
     },
     {
       "name": "LME Boundaries Offshore Updated 2013-08",
       "path": "offshore/json/lme66-offshore.topojson",
       "format": "topojson",
       "mediatype": "application/json",
-      "bytes":  217
+      "bytes": 217933
     }
   ],
   "bugs": {
