@@ -59,5 +59,8 @@
   "bugs": {
     "url": "https://github.com/datasets/lme-large-marine-ecosystems/issues"
   },
-  "homepage": "https://github.com/datasets/lme-large-marine-ecosystems/"
+  "homepage": "https://github.com/datasets/lme-large-marine-ecosystems/",
+  "has_solutions": [
+    "logistics"
+  ]
 }
