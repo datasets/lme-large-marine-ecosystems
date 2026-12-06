@@ -3,6 +3,12 @@
 LME (Large Marine Ecosystems)
 ===========================
 
-LME global dataset; originally .kml (.kmz), and .shp formats, converted to .geojson/.topojson  
-originally found:  
-http://www.lme.noaa.gov/index.php?option=com_content&view=article&id=177&Itemid=75
+LME global dataset; originally .kml (.kmz), and .shp formats, converted to .geojson/.topojson. The files here are the 66 LME boundaries as updated in August 2013.
+
+## Data sources
+
+The data was published by the NOAA Large Marine Ecosystems Program on its site, lme.noaa.gov. That site is now offline and NOAA has no current page for these files.
+
+* Download (shapefiles, still available): the archived "Digital Data Downloads" page of the LME data portal, hosted by GEF IW:LEARN: https://archive.iwlearn.net/lme.edc.uri.edu/lme.edc.uri.edu/lme.edc.uri.edu/index.php/digital-data.html ([LME66.zip](https://archive.iwlearn.net/lme.edc.uri.edu/lme.edc.uri.edu/lme.edc.uri.edu/images/Content/Downloads/DigitalData/LME66.zip), [LME66_Offshore.zip](https://archive.iwlearn.net/lme.edc.uri.edu/lme.edc.uri.edu/lme.edc.uri.edu/images/Content/Downloads/DigitalData/LME66_Offshore.zip)). That page dates these files April 2017, so they may differ slightly from the 2013 copy here.
+* NOAA's catalogue record for the LME Program (no downloads): https://www.fisheries.noaa.gov/inport/item/20784
+* The original NOAA page, as archived by the Wayback Machine: https://web.archive.org/web/20131206060555/http://www.lme.noaa.gov/index.php?option=com_content&view=article&id=177&Itemid=75

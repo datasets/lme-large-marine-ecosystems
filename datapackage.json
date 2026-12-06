@@ -7,10 +7,20 @@
     "type": "git",
     "url": "git://github.com/datasets/lme-large-marine-ecosystems.git"
   },
-  "sources": [{
-    "name": "LME (Large Marine Ecosystems) of the World",
-    "web": "http://www.lme.noaa.gov/index.php?option=com_content&view=article&id=177&Itemid=75"
-  }],
+  "sources": [
+    {
+      "title": "LME data portal digital data downloads (archived by GEF IW:LEARN; originally NOAA LME Program, lme.noaa.gov, now offline)",
+      "path": "https://archive.iwlearn.net/lme.edc.uri.edu/lme.edc.uri.edu/lme.edc.uri.edu/index.php/digital-data.html"
+    },
+    {
+      "title": "NOAA InPort record: Large Marine Ecosystems (LME) Program",
+      "path": "https://www.fisheries.noaa.gov/inport/item/20784"
+    },
+    {
+      "title": "Original NOAA page (Wayback Machine archive)",
+      "path": "https://web.archive.org/web/20131206060555/http://www.lme.noaa.gov/index.php?option=com_content&view=article&id=177&Itemid=75"
+    }
+  ],
   "keywords": [
     "topojson",
     "shapefile",
