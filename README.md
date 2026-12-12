@@ -3,6 +3,8 @@
 LME (Large Marine Ecosystems)
 ===========================
 
+Scientists divide the world's coastal oceans into 66 large marine ecosystems, each a region with its own seabed, currents and food web, from the Baltic Sea to the waters around Antarctica. The package maps their boundaries as GeoJSON, TopoJSON and shapefiles, as updated in August 2013 by NOAA's Large Marine Ecosystems Program, with a matching offshore layer.
+
 LME global dataset; originally .kml (.kmz), and .shp formats, converted to .geojson/.topojson. The files here are the 66 LME boundaries as updated in August 2013.
 
 ## Data sources

@@ -1,76 +1,78 @@
 {
-  "name": "lme-large-marine-ecosystems",
-  "title": "LME (Large Marine Ecosystems) of the World",
-  "version": "0.1.0",
-  "description": "geodata data package providing geojson polygons and shapefiles for LME (Large Marine Ecosystems)",
-  "repository": {
-    "type": "git",
-    "url": "git://github.com/datasets/lme-large-marine-ecosystems.git"
+ "name": "lme-large-marine-ecosystems",
+ "title": "Large Marine Ecosystems of the World",
+ "version": "0.1.0",
+ "description": "Scientists divide the world's coastal oceans into 66 large marine ecosystems, each a region with its own seabed, currents and food web, from the Baltic Sea to the waters around Antarctica. The package maps their boundaries as GeoJSON, TopoJSON and shapefiles, as updated in August 2013 by NOAA's Large Marine Ecosystems Program, with a matching offshore layer.",
+ "repository": {
+  "type": "git",
+  "url": "git://github.com/datasets/lme-large-marine-ecosystems.git"
+ },
+ "sources": [
+  {
+   "title": "LME data portal digital data downloads (archived by GEF IW:LEARN; originally NOAA LME Program, lme.noaa.gov, now offline)",
+   "path": "https://archive.iwlearn.net/lme.edc.uri.edu/lme.edc.uri.edu/lme.edc.uri.edu/index.php/digital-data.html"
   },
-  "sources": [
-    {
-      "title": "LME data portal digital data downloads (archived by GEF IW:LEARN; originally NOAA LME Program, lme.noaa.gov, now offline)",
-      "path": "https://archive.iwlearn.net/lme.edc.uri.edu/lme.edc.uri.edu/lme.edc.uri.edu/index.php/digital-data.html"
-    },
-    {
-      "title": "NOAA InPort record: Large Marine Ecosystems (LME) Program",
-      "path": "https://www.fisheries.noaa.gov/inport/item/20784"
-    },
-    {
-      "title": "Original NOAA page (Wayback Machine archive)",
-      "path": "https://web.archive.org/web/20131206060555/http://www.lme.noaa.gov/index.php?option=com_content&view=article&id=177&Itemid=75"
-    }
-  ],
-  "keywords": [
-    "topojson",
-    "shapefile",
-    "marine",
-    "ecosystems",
-    "lme",
-    "geojson",
-    "spatialdata",
-    "geodata",
-    "vector"
-  ],
-  "licenses": [{
-    "type": "ODC-PDDL",
-    "url": "http://opendatacommons.org/licenses/pddl/1.0/"
-  }],
-  "resources": [
-    {
-      "name": "GeoJSON LME Boundaries Polygon Updated 2013-08",
-      "path": "polygons/json/lme66.geojson",
-      "format": "geojson",
-      "mediatype": "application/json",
-      "bytes": 17303231
-    },
-    {
-      "name": "TopoJSON LME Boundaries Polygon Updated 2013-08",
-      "path": "polygons/json/lme66.topojson",
-      "format": "topojson",
-      "mediatype": "application/json",
-      "bytes": 5472307
-    },
-    {
-      "name": "GeoJSON LME Boundaries Offshore Updated 2013-08",
-      "path": "offshore/json/lme66-offshore.geojson",
-      "format": "geojson",
-      "mediatype": "application/json",
-      "bytes": 760349
-    },
-    {
-      "name": "LME Boundaries Offshore Updated 2013-08",
-      "path": "offshore/json/lme66-offshore.topojson",
-      "format": "topojson",
-      "mediatype": "application/json",
-      "bytes": 217933
-    }
-  ],
-  "bugs": {
-    "url": "https://github.com/datasets/lme-large-marine-ecosystems/issues"
+  {
+   "title": "NOAA InPort record: Large Marine Ecosystems (LME) Program",
+   "path": "https://www.fisheries.noaa.gov/inport/item/20784"
   },
-  "homepage": "https://github.com/datasets/lme-large-marine-ecosystems/",
-  "has_solutions": [
-    "logistics"
-  ]
+  {
+   "title": "Original NOAA page (Wayback Machine archive)",
+   "path": "https://web.archive.org/web/20131206060555/http://www.lme.noaa.gov/index.php?option=com_content&view=article&id=177&Itemid=75"
+  }
+ ],
+ "keywords": [
+  "topojson",
+  "shapefile",
+  "marine",
+  "ecosystems",
+  "lme",
+  "geojson",
+  "spatialdata",
+  "geodata",
+  "vector"
+ ],
+ "licenses": [
+  {
+   "type": "ODC-PDDL",
+   "url": "http://opendatacommons.org/licenses/pddl/1.0/"
+  }
+ ],
+ "resources": [
+  {
+   "name": "GeoJSON LME Boundaries Polygon Updated 2013-08",
+   "path": "polygons/json/lme66.geojson",
+   "format": "geojson",
+   "mediatype": "application/json",
+   "bytes": 17303231
+  },
+  {
+   "name": "TopoJSON LME Boundaries Polygon Updated 2013-08",
+   "path": "polygons/json/lme66.topojson",
+   "format": "topojson",
+   "mediatype": "application/json",
+   "bytes": 5472307
+  },
+  {
+   "name": "GeoJSON LME Boundaries Offshore Updated 2013-08",
+   "path": "offshore/json/lme66-offshore.geojson",
+   "format": "geojson",
+   "mediatype": "application/json",
+   "bytes": 760349
+  },
+  {
+   "name": "LME Boundaries Offshore Updated 2013-08",
+   "path": "offshore/json/lme66-offshore.topojson",
+   "format": "topojson",
+   "mediatype": "application/json",
+   "bytes": 217933
+  }
+ ],
+ "bugs": {
+  "url": "https://github.com/datasets/lme-large-marine-ecosystems/issues"
+ },
+ "homepage": "https://github.com/datasets/lme-large-marine-ecosystems/",
+ "has_solutions": [
+  "logistics"
+ ]
 }
