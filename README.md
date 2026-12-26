@@ -7,6 +7,8 @@ Scientists divide the world's coastal oceans into 66 large marine ecosystems, ea
 
 LME global dataset; originally .kml (.kmz), and .shp formats, converted to .geojson/.topojson. The files here are the 66 LME boundaries as updated in August 2013.
 
+`polygons/json/lme66-small.geojson` is a light version (about 200 KB) for small maps, with fine detail and small islands removed.
+
 ## Data sources
 
 The data was published by the NOAA Large Marine Ecosystems Program on its site, lme.noaa.gov. That site is now offline and NOAA has no current page for these files.
